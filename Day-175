@@ -1,0 +1,8 @@
+#include <stdio.h>
+
+int main() {
+    printf("Integer: %d", 25);      // Output: Integer: 25
+    printf("Float: %f", 3.14);      // Output: Float: 3.140000
+    printf("Character: %c", 'A');   // Output: Character: A
+    return 0;
+}
