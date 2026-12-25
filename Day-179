@@ -1,0 +1,10 @@
+#include <stdio.h> // Standard library for input and output functions
+
+int main() {
+    // Display letter pairs in two columns using tab (\t) and newline (\n)
+    printf("A\tB\n"); // Print A and B with a tab in between, then move to next line
+    printf("C\tD\n"); // Print C and D similarly
+    printf("E\tF\n"); // Print E and F
+
+    return 0; // Indicate that the program finished successfully
+}
